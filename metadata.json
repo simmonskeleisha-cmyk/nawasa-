@@ -1,0 +1,6 @@
+{
+  "name": "NAWASA Customer Service & Water Assistant",
+  "description": "Official interactive customer service landing page and AI chatbot assistant for National Water & Sewerage Authority (NAWASA) Grenada.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
