@@ -1,0 +1,45 @@
+import React from 'react';
+
+interface HelmetProps {
+  className?: string;
+  size?: number;
+  color?: string;
+}
+
+export const ConstructionHelmetIcon: React.FC<HelmetProps> = ({
+  className = '',
+  size = 24,
+  color = '#0678ff',
+}) => {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+    >
+      {/* Outer Helmet Dome */}
+      <path
+        d="M3 13C3 7.47715 7.47715 3 13 3C17.4183 3 21.1411 5.86248 22.4286 9.80952C22.7937 10.9272 21.9565 12 20.7816 12H3.21839C2.95754 12 2.76677 12.242 2.82563 12.4958C2.93297 12.9587 3.06667 13.4074 3.2246 13.8398C3.51888 14.6427 3.93922 15.3888 4.46973 16.0522H19.5303C20.0608 15.3888 20.4811 14.6427 20.7754 13.8398"
+        stroke={color}
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      {/* Front Helmet Rim / Brim */}
+      <path
+        d="M1 16.5C1 15.6716 1.67157 15 2.5 15H21.5C22.3284 15 23 15.6716 23 16.5C23 17.3284 22.3284 18 21.5 18H2.5C1.67157 18 1 17.3284 1 16.5Z"
+        fill={color}
+      />
+      {/* Center Ridge / Crown Stripe */}
+      <path
+        d="M11 3.25V12M13 3.25V12"
+        stroke="#FFFFFF"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+};
